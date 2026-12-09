@@ -1,0 +1,6 @@
+node_modules/
+android/app/build/
+ios/App/Pods/
+*.keystore
+*.jks
+.DS_Store
