@@ -54,10 +54,9 @@ Android Studio → **Build → Generate Signed App Bundle or APK → Android App
 ## Структура проекта
 
 - `www/index.html` — вся игра: логика, уровни, карта, эффекты, анимации.
-- `www/img/` — картинки: персонажи целиком (`hero.webp` и т. д.), их части для анимации (`hero_gun.webp`, `dragon_wingL.webp` и т. д.) и заставки (`*_art.webp`).
+- `www/img/` — картинки: персонажи целиком (`hero.webp` и т. д.) и заставки (`*_art.webp`).
 - `art/` — исходные картинки персонажей в полном качестве.
 - `tools/cut.py` — убирает фон с картинок (rembg).
-- `tools/rig.py` — режет персонажей на подвижные части (руки, головы, крылья) и задаёт точки шарниров и глаз.
 - `capacitor.config.json`, `package.json` — настройки для сборки Android/iOS.
 
 ## Быстро поиграть на компьютере
